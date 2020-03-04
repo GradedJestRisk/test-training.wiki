@@ -1,0 +1,8 @@
+[https://martinfowler.com/bliki/TestDouble.html Fowler on test doubles]
+
+List:
+* dummy objects 
+* fake objects 
+* stubs 
+* spies
+* mocks
