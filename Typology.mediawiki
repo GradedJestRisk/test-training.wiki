@@ -1,0 +1,8 @@
+Types:
+* [https://martinfowler.com/bliki/UnitTest.html Unit]
+* Integration
+* Acceptance
+* End to end (E2)
+
+= Unit = 
+[https://martinfowler.com/bliki/UnitTest.html Fowler on unit tests]
