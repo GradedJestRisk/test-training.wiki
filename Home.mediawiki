@@ -1,0 +1,3 @@
+To test or not to test
+
+[https://martinfowler.com/testing/ Fowler on testing]
