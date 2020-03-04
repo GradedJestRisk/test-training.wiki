@@ -1,3 +1,5 @@
-To test or not to test
+To test or not to test, why, when, how ?
+
+What is a test ?
 
 [https://martinfowler.com/testing/ Fowler on testing]
