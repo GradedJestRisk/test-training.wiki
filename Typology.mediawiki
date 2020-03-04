@@ -9,3 +9,14 @@ Types
 
 = Unit = 
 [https://martinfowler.com/bliki/UnitTest.html Fowler on unit tests]
+
+List:
+* low-level, focusing on a small part of the software system
+* usually written these days by the programmers themselves
+* expected to be significantly faster than other kinds of tests
+
+Unit:
+* OO design tends to treat a class 
+* procedural or FP might consider a single function
+* a bunch of closely related classes
+* it's a situational thing - the team decides what makes sense
