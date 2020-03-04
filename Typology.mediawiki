@@ -8,6 +8,8 @@ Types
 * End to end (E2)
 
 = Unit = 
+
+== Definition ==
 [https://martinfowler.com/bliki/UnitTest.html Fowler on unit tests]
 
 List:
@@ -20,3 +22,19 @@ Unit:
 * procedural or FP might consider a single function
 * a bunch of closely related classes
 * it's a situational thing - the team decides what makes sense
+
+== Styles ==
+List:
+* mockist: solitary test (do NOT talk to real code when in test);
+* classic: social test (do NOT talk to real code when in test).
+
+"We write the tests assuming everything other than that unit is working correctly, unless communicating with the collaborators was awkward (such as a remote credit card verification system)." 
+=> Classic
+
+[https://martinfowler.com/articles/mocksArentStubs.html Fowler on unit test style]
+
+
+= Integration = 
+
+== Definition ==
+[https://martinfowler.com/bliki/IntegrationTest.html Fowler on integration tests]
