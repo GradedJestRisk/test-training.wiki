@@ -38,3 +38,5 @@ List:
 
 == Definition ==
 [https://martinfowler.com/bliki/IntegrationTest.html Fowler on integration tests]
+
+Involve test double. If external services are involved, consider adding [https://martinfowler.com/bliki/ContractTest.html Contract tests] to ensure the test double has the same behaviour as the external service.
