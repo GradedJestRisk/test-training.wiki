@@ -9,3 +9,7 @@ What is a test ?
 * exercise (When)
 * verify (Then)
 * teardown
+
+SUT:
+* object-under-test 
+* system-under-test
