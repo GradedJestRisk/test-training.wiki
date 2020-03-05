@@ -1,15 +1,18 @@
 To test or not to test, why, when, how ?
 
+= What ? =
 What is a test ?
 
 [https://martinfowler.com/testing/ Fowler on testing]
 
+= steps =
 4 steps:
 * setup (Given)
 * exercise (When)
 * verify (Then)
 * teardown
 
+= SUT & collaborators =
 SUT:
 * object-under-test 
 * system-under-test
