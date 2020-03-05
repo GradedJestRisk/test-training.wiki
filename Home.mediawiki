@@ -3,3 +3,9 @@ To test or not to test, why, when, how ?
 What is a test ?
 
 [https://martinfowler.com/testing/ Fowler on testing]
+
+4 steps:
+* setup (Given)
+* exercise (When)
+* verify (Then)
+* teardown
