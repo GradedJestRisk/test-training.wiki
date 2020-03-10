@@ -1,0 +1,4 @@
+Questions:
+* should we/when assert component has been called with proper arguments ? unit ? component ?
+* component test between non in/out component ?
+* downside of unit tests ?
