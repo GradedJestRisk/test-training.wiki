@@ -6,11 +6,17 @@ What is a test ?
 [https://martinfowler.com/testing/ Fowler on testing]
 
 = steps =
+
 4 steps:
 * setup (Given)
 * exercise (When)
 * verify (Then)
 * teardown
+
+3 steps (3A):
+* arrange
+* act
+* assert
 
 = SUT & collaborators =
 SUT:
