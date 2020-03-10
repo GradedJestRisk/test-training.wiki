@@ -1,15 +1,17 @@
-= Overview =
+= Fowler =
+== Overview ==
 Aka [https://martinfowler.com/bliki/TestPyramid.html "Test pyramid"]
 
 Types
 * [https://martinfowler.com/bliki/UnitTest.html Unit]
 * Integration
 * Acceptance
-* End to end (E2)
+* End to end (E2E)
 
-= Unit = 
 
-== Definition ==
+== Unit ==
+
+=== Definition ===
 [https://martinfowler.com/bliki/UnitTest.html Fowler on unit tests]
 
 List:
@@ -23,7 +25,7 @@ Unit:
 * a bunch of closely related classes
 * it's a situational thing - the team decides what makes sense
 
-== Styles ==
+=== Styles ===
 List:
 * mockist: solitary test (do NOT talk to real code when in test);
 * classic: social test (do NOT talk to real code when in test).
@@ -33,10 +35,60 @@ List:
 
 [https://martinfowler.com/articles/mocksArentStubs.html Fowler on unit test style]
 
+== Integration = =
 
-= Integration = 
-
-== Definition ==
 [https://martinfowler.com/bliki/IntegrationTest.html Fowler on integration tests]
 
 Involve test double. If external services are involved, consider adding [https://martinfowler.com/bliki/ContractTest.html Contract tests] to ensure the test double has the same behaviour as the external service.
+
+== OCTO ==
+Source [https://blog.octo.com/en/the-test-pyramid-in-practice-1-5/  here]:
+
+Overview:
+* unit
+* component
+* contract
+* integration
+* end to end 
+* functional / acceptance
+
+== Unit ==
+Schema [https://blog.octo.com/en/the-test-pyramid-in-practice-2-5/ here]
+
+Test component, mocking collaborators - exclude component with annotation / glue / conf => don't assert external calls, test BR
+* Mockito (no Spring ?)
+
+== component ==
+Schema [https://blog.octo.com/en/the-test-pyramid-in-practice-3-5/ here]
+
+Test component boundary, still with no real collaborators (crossroad on unit & integration) - validate glue and config:
+* in-memory DB for repo
+*  HTTP (not using network)
+** out: Wiremock for client
+** in: WebMvcTest for controller
+* Spring: use SpringBootTest with classes names
+
+== contract (WS) ==
+Schema [https://blog.octo.com/en/the-test-pyramid-in-practice-4-5/ here]
+Check consumer/producer contact (eg. openAPi contract) in semi-isolation (use stub)
+*  Spring Cloud Contract verifier 
+* PACT
+
+== Integration ==
+Schema [https://blog.octo.com/en/the-test-pyramid-in-practice-5-5/ here]
+
+Check component communicate with REAL collaborators (do not check parameter or results, check that collaborator has ben called)
+* Spring runner, @SpringBootTest with no class
+
+== end to end ==
+Schema [https://blog.octo.com/en/the-test-pyramid-in-practice-5-5/ here]
+
+Integration between ALL components: assert wiring, not BR
+* GUI: selenium
+* API: rest-assure
+
+== functional test (acceptance) ==
+Schema [https://blog.octo.com/en/the-test-pyramid-in-practice-5-5/ here]
+
+Smoke test on happy path => build confidence so business know BR regression testing is done in unit tests
+* cucumber
