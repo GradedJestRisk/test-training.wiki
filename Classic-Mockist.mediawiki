@@ -1,0 +1,60 @@
+Source post [https://martinfowler.com/articles/mocksArentStubs.html here]
+
+<quote>
+TDD's origins were a desire to get strong automatic regression testing that supported evolutionary design.
+Along the way its practitioners discovered that writing tests first made a significant improvement to the design process.
+Mockists have a strong idea of what kind of design is a good design and have developed mock libraries primarily to help people develop this design style.
+</quote>
+
+= Classic =
+
+Definition:
+* fixture, object mothers then real implementation (not seeders)
+* exercise multiple real objects
+
+Pros:
+* no mock setup
+
+Cons:
+* bug cause many test to fail (OK si TDD)
+* complex object mothers
+* lazy developers may not test at unit level
+* can domain-drive design (middle-out)
+* may induce query method creation to assert state
+
+= Mockist (GOOSE) =
+Pros:
+* bugs cause one test to fail
+* test is done at unit level (not lazy option)
+* support outside-in
+* promote role interface
+* promote OO (delegate behavior to objects - ask, don't tell), why ?
+Cons :
+* mock setup at each test, coupled to implementation (which object to call ?) => BDUF ?
+
+= Conclusion =
+Classical unit test produce mini-integration test, preventing false negative (wrong expectation on mock)
+=> should use anyway acceptance test
+
+
+= Design =
+<quote>
+Mock objects came out of the XP community, and one of the principal features of XP is its emphasis on Test Driven Development - where a system design is evolved through iteration driven by writing tests.
+
+Thus it's no surprise that the mockists particularly talk about the effect of mockist testing on a design.
+In particular they advocate a style called need-driven development.
+With this style you begin developing a user story by writing your first test for the outside of your system, making some interface object your SUT. By thinking through the expectations upon the collaborators, you explore the interaction between the SUT and its neighbors - effectively designing the outbound interface of the SUT.
+
+Once you have your first test running, the expectations on the mocks provide a specification for the next step and a starting point for the tests. You turn each expectation into a test on a collaborator and repeat the process working your way into the system one SUT at a time. This style is also referred to as outside-in, which is a very descriptive name for it. It works well with layered systems. You first start by programming the UI using mock layers underneath. Then you write tests for the lower layer, gradually stepping through the system one layer at a time. This is a very structured and controlled approach, one that many people believe is helpful to guide newcomers to OO and TDD.
+
+Classic TDD doesn't provide quite the same guidance. You can do a similar stepping approach, using stubbed methods instead of mocks.
+To do this, whenever you need something from a collaborator you just hard-code exactly the response the test requires to make the SUT work. Then once you're green with that you replace the hard coded response with a proper code.
+
+But classic TDD can do other things too.
+A common style is middle-out.
+In this style you take a feature and decide what you need in the domain for this feature to work.
+You get the domain objects to do what you need and once they are working you layer the UI on top.
+Doing this you might never need to fake anything.
+A lot of people like this because it focuses attention on the domain model first, which helps keep domain logic from leaking into the UI.
+
+</quote>
