@@ -1,0 +1,1 @@
+[https://codurance.com/2011/07/16/testing-legacy-hard-wired-dependencies/ Break dependencies]
