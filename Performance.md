@@ -1,0 +1,1 @@
+[https://medium.com/shyp-engineering/speeding-up-javascript-test-time-1000x-460c528418e7 Quicken test suite]
