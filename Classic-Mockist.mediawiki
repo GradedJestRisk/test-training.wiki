@@ -1,9 +1,20 @@
-Source post [https://martinfowler.com/articles/mocksArentStubs.html'#DrivingTdd here]
+Source posts
+
+[https://martinfowler.com/articles/mocksArentStubs.html'#DrivingTdd Here (Fowler, MocksArentStubs)]
 
 <blockquote>
 TDD's origins were a desire to get strong automatic regression testing that supported evolutionary design.
 Along the way its practitioners discovered that writing tests first made a significant improvement to the design process.
 Mockists have a strong idea of what kind of design is a good design and have developed mock libraries primarily to help people develop this design style.
+</blockquote>
+
+And [https://martinfowler.com/bliki/UnitTest.html there (Fowler, Unit Test)]
+<blockquote>
+Mockists insist upon solitary unit tests, while classicists prefer sociable tests.
+Indeed using sociable unit tests was one of the reasons we were criticized for our use of the term "unit testing". 
+I think that the term "unit testing" is appropriate because these tests are tests of the behavior of a single unit. 
+(..)
+Indeed some classicist xunit testers also argue that any collaboration with external resources, such as a database or filesystem, should use doubles. Partly this is due to non-determinism risk, partly due to speed. 
 </blockquote>
 
 = Classic =
