@@ -2,8 +2,8 @@
 
 == install ==
 Steps:
-* install module and binary (used by browser)<code> npm install cypress --save-dev </code
-* check <code> npx cypress --version </code, you should get 2 items
+* install module and binary (used by browser)<code> npm install cypress --save-dev </code>
+* check <code> npx cypress --version </code>, you should get 2 items
 <pre>
 Cypress package version: ...
 Cypress binary version: ....
