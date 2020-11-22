@@ -1,5 +1,8 @@
 = Artillery =
 
+== Expectation ==
+[https://artillery.io/docs/guides/plugins/plugin-expectations-assertions.html#Usage API]
+
 == Debug ==
 List:
 * request <code>DEBUG=http:request</code>
