@@ -1,0 +1,8 @@
+= Artillery =
+
+== Debug ==
+List:
+* request <code>DEBUG=http:request</code>
+* response <code>DEBUG=http:response</code>
+* both <code>DEBUG=http:*</code>
+
