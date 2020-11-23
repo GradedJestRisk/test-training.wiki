@@ -1,7 +1,28 @@
-= Artillery =
+= Home-made (bash)=
+Use curl
+
+= SIEGE (C + ?) =
+[https://github.com/JoeDog/siege Repo]
+ 
+
+= Artillery (YAML + JS) =
 
 == Expectation ==
 [https://artillery.io/docs/guides/plugins/plugin-expectations-assertions.html#Usage API]
+
+Install
+<code>npm install --save-dev artillery-plugin-expect </code>
+
+Test
+<pre>
+      - post:
+          url: "http://localhost:7000/signin"
+          headers:
+            Content-Type: "application/x-www-form-urlencoded"
+          body: "{{ samlRequest }}"
+          expect:
+            - statusCode: 301
+</pre>
 
 == Debug ==
 List:
