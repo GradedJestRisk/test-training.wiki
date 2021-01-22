@@ -15,6 +15,6 @@ Cypress binary version: ....
 == run ==
 List:
 * no GUI at all : <code>npx cypress run --headless</code>
-* test from folder: <code>npx cypress run --spec <PATH_TO_FOLDER>/*</code>
+* test from folder: <code>npx cypress run --spec "**/<FOLDER>/*.feature"</code>
 
 
