@@ -11,3 +11,9 @@ Cypress binary version: ....
 * launch IDE <code>npx cypress open</code>
 * launch action test sample
 * check you can access intermediate steps
+
+== run ==
+List:
+* no GUI at all : <code>cypress run --headless</code>
+
+
